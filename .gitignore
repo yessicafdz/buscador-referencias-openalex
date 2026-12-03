@@ -1,0 +1,15 @@
+# Tu configuración personal de temas (usa temas_ejemplo.json como plantilla)
+temas.json
+
+# Resultados de las búsquedas
+Referencias_*/
+_estado.json
+indice_*.csv
+*.ris
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

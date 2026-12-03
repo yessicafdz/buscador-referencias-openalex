@@ -1,0 +1,38 @@
+{
+  "nombre": "Ejemplo: puntos cuánticos de carbono",
+  "carpeta_salida": "Referencias_Ejemplo",
+  "total": 30,
+
+  "variables": {
+    "CDS": "(\"carbon dots\" OR \"carbon quantum dots\" OR \"carbon nanodots\" OR CQDs)"
+  },
+
+  "temas": [
+    {
+      "carpeta": "01_sintesis_a_partir_de_biomasa",
+      "cuota": 12,
+      "busquedas": [
+        {"consulta": "{CDS} AND (biomass OR \"green synthesis\")"},
+        {"consulta": "{CDS} AND (hydrothermal OR microwave) AND biomass"}
+      ]
+    },
+    {
+      "carpeta": "02_propiedades_opticas",
+      "cuota": 10,
+      "busquedas": [
+        {"consulta": "{CDS} AND (photoluminescence OR \"quantum yield\")"}
+      ]
+    },
+    {
+      "carpeta": "03_revisiones",
+      "cuota": 8,
+      "busquedas": [
+        {"consulta": "{CDS}", "filtro": "is_oa:true,type:review,publication_year:>2014", "orden": "cited_by_count:desc"}
+      ]
+    }
+  ],
+
+  "articulos_clave": [
+    {"doi": "10.1038/nprot.2013.087", "palabra": "quantum", "nota": "Protocolo para medir rendimiento cuántico de fluorescencia"}
+  ]
+}
